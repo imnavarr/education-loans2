@@ -1,0 +1,88 @@
+:root {
+  --ink: #222222;        
+  --muted: #666666;      
+  --rule: #dddddd;       
+  --accent: grey;     
+}
+
+.byline {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-align: left;
+}
+
+header {
+  padding-bottom: 25px;
+  margin-bottom: 30px;
+  border-bottom: 3px solid var(--accent);
+  font-family: Optima, sans-serif;
+}
+
+article { max-width: 700px;
+  margin: 40px auto;
+}
+
+p {
+  margin: 0 0 22px;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+h1 {
+  font-family: Optima, sans-serif;
+  font-size: 36px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin: 40px 0 15px;
+  font-family: Optima, sans-serif;
+  color: rgb(37, 36, 36);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+h3 {
+   margin: 40px 0 15px;
+  font-family: Optima, sans-serif;
+  color: rgb(37, 36, 36);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+figure {
+  margin: 40px 0 15px;
+  padding: 15px;;
+}
+
+Figure img {
+  display: block;
+  width: 100%;
+  max-width: 500%;
+  height:auto;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #666666;
+  text-align: left;
+  margin-top: 10px;
+}
+
+
+iframe {
+  width: 100%;
+  height: 400px;
+  border: none;
+  padding: 15px;
+}
+
